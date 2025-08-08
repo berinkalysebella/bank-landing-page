@@ -1,0 +1,93 @@
+<!-- <p>home works!</p>
+<h1>Hello, Welcometo our Web Site</h1>
+<nav>
+  <ul>
+    <li><a routeLiink="/home" routeLinkaActive="Active">Home</a></li>
+    <li><a routeLink="/about" routeLinkActive="Active">About</a></li>
+  </ul>
+</nav>
+<div class="container">
+ 
+<table class="table">
+   
+    <thead>
+        <tr>
+            <th>Name</th> <br>
+            <th>Tel</th> <br>
+            <th>Email</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td> Lyse </td> <br>
+
+            <td> 67876576 </td> <br>
+
+            <td> lyse.gmail.com </td>
+        </tr> <br>
+        <tr>
+            <td>Baudrine</td> <br>
+
+            <td>69003540</td> <br>
+
+            <td>baudrine.gmail.com</td>
+        </tr>
+
+        <br>
+
+        <tr>
+
+            <td>Boni</td> <br>
+
+            <td>87657848</td> <br>
+
+            <td>boni.gmail.com</td>
+        </tr>
+
+        <br>
+         
+        <tr>
+
+            <td>Micha</td> <br>
+
+            <td>87657646</td> <br>
+
+            <td>micha.gmail.com</td>
+        </tr>
+    </tbody>
+</table>
+</div>
+<button class="btn btn-success">Envoyer</button>  -->
+<div id="Card">
+    <div id="inside">
+        <header>
+            <div class="left">
+                <div id="name">{{about.name}}</div>
+            </div>
+            <div class="right">
+               <div  id=" hp">{{about.hp}}HP</div>
+               <img class="icon" src="/eyecam-co.svg">
+            </div>
+        </header>
+        <figure id="art">
+            <img src="/image (6).jpg" alt="image">
+            <figcaption>{{about.figureCaption}} </figcaption>
+        </figure>
+        <div id="Capacities">
+            <div class="Capacity">
+                <div class="main">
+                    <div class="cost">
+                        <img class="image" src="/favicon-32x32.png" alt="favicon">
+                        <img class="image" src="/favicon-32x32.png" alt="favicon">
+                    </div>
+                    <div class="name">{{about.attackName}}</div>
+                    <div class="damage">{{about.attackStrenght}}</div>
+                </div>
+            </div>
+            <div class="Description">
+                {{about.attackDescription}}
+            </div>
+        </div>
+    </div>
+</div>
